@@ -1,0 +1,352 @@
+[
+  {
+    "question": "政治心理学主要研究什么内容？",
+    "answer": "研究政治精英、政治行為、以及兩者間的互動。",
+    "language": "chinese",
+    "source_article_id": "56",
+    "source_chunk_index": 8
+  },
+  {
+    "question": "四川省的别称“巴蜀”源于哪两个古国？",
+    "answer": "巴国和蜀国。",
+    "language": "chinese",
+    "source_article_id": "447",
+    "source_chunk_index": 0
+  },
+  {
+    "question": "中国最早的电影院叫什么名字？诞生于哪一年？",
+    "answer": "权仙电戏院，诞生于1907年1月。",
+    "language": "chinese",
+    "source_article_id": "467",
+    "source_chunk_index": 18
+  },
+  {
+    "question": "2012年，中国大陆地区的哪个产业首次超过第二产业，占GDP比重最大？",
+    "answer": "第三產業。",
+    "language": "chinese",
+    "source_article_id": "263",
+    "source_chunk_index": 16
+  },
+  {
+    "question": "在抗战时期，哪次事件使得青天白日满地红旗成为中国军人洗刷耻辱的象征？",
+    "answer": "四行倉庫保衛戰（八百壯士升旗）。",
+    "language": "chinese",
+    "source_article_id": "583",
+    "source_chunk_index": 7
+  },
+  {
+    "question": "1986年9月，邓小平在会见日本公明党委员长时，对政治体制改革提出了什么看法？",
+    "answer": "他提出改革包括政治体制改革，但前提是坚持党的领导，实行党政分开，提高行政效率，不能照抄西方宪政制度。",
+    "language": "chinese",
+    "source_article_id": "270",
+    "source_chunk_index": 26
+  },
+  {
+    "question": "抚顺市的著名景观可以用哪四句话概括？",
+    "answer": "“上水库，下大坑，进监狱，学雷锋”。",
+    "language": "chinese",
+    "source_article_id": "501",
+    "source_chunk_index": 13
+  },
+  {
+    "question": "TeX排版系统在处理数学公式间距时，参考了哪些出版社或期刊的书籍？",
+    "answer": "艾迪生韦斯利出版社（Addison-Wesley）、数学期刊《Acta Mathematica》和《Indagationes Mathematicae》。",
+    "language": "chinese",
+    "source_article_id": "387",
+    "source_chunk_index": 2
+  },
+  {
+    "question": "卢卡斯等人（Lucas et al.）在2005年的研究中指出了什么关于教育心理学教科书的问题？",
+    "answer": "缺乏对教育心理学和学校心理学的代表性。",
+    "language": "chinese",
+    "source_article_id": "297",
+    "source_chunk_index": 9
+  },
+  {
+    "question": "于格·卡佩作为国王最大的成就是什么？",
+    "answer": "作为国王存活下去，并打败了加洛林王朝的宣称者，建立了卡佩王朝。",
+    "language": "chinese",
+    "source_article_id": "607",
+    "source_chunk_index": 9
+  },
+  {
+    "question": "What is \"Brickfilm\"?",
+    "answer": "A subgenre of object animation involving using Lego or other similar brick toys to make an animation.",
+    "language": "english",
+    "source_article_id": "593",
+    "source_chunk_index": 35
+  },
+  {
+    "question": "According to the Human Development Index, where does Afghanistan rank in terms of development?",
+    "answer": "It is the 15th least developed country in the world.",
+    "language": "english",
+    "source_article_id": "737",
+    "source_chunk_index": 63
+  },
+  {
+    "question": "What percentage of the asteroid belt's total mass is accounted for by the four largest objects?",
+    "answer": "Maybe 62%.",
+    "language": "english",
+    "source_article_id": "791",
+    "source_chunk_index": 25
+  },
+  {
+    "question": "Which dynasty ruled the area of present-day Azerbaijan after the Safavids?",
+    "answer": "The Iranian Afsharid dynasty.",
+    "language": "english",
+    "source_article_id": "746",
+    "source_chunk_index": 10
+  },
+  {
+    "question": "According to the American Psychological Association, is a woman's first abortion in the first trimester a threat to her mental health?",
+    "answer": "No, it is not a threat to mental health.",
+    "language": "english",
+    "source_article_id": "765",
+    "source_chunk_index": 25
+  },
+  {
+    "question": "Who was Agnetha Fältskog's main inspiration in her early years?",
+    "answer": "Connie Francis.",
+    "language": "english",
+    "source_article_id": "880",
+    "source_chunk_index": 11
+  },
+  {
+    "question": "Which 2004 film features Brad Pitt as Achilles?",
+    "answer": "Troy.",
+    "language": "english",
+    "source_article_id": "305",
+    "source_chunk_index": 53
+  },
+  {
+    "question": "Who did William Seward view as the \"de facto head of government\" in the early stages of Lincoln's presidency?",
+    "answer": "Himself.",
+    "language": "english",
+    "source_article_id": "863",
+    "source_chunk_index": 36
+  },
+  {
+    "question": "Who defined \"Thesis I\" known as the Church–Turing thesis?",
+    "answer": "Stephen C. Kleene.",
+    "language": "english",
+    "source_article_id": "775",
+    "source_chunk_index": 81
+  },
+  {
+    "question": "What is the Wetumpka crater also known as?",
+    "answer": "Astrobleme (\"star-wound\").",
+    "language": "english",
+    "source_article_id": "303",
+    "source_chunk_index": 32
+  },
+  {
+    "question": "Quelle nouvelle puissance a attaqué les princes mittaniens de Syrie durant la fin du règne d'Amenhotep III ?",
+    "answer": "L'empereur des Hittites, Soupilouliouma (le Hatti).",
+    "language": "french",
+    "source_article_id": "341",
+    "source_chunk_index": 5
+  },
+  {
+    "question": "Quelle identité Arsène Lupin prend-il pour ouvrir son agence de détective à Paris ?",
+    "answer": "Jim Barnett.",
+    "language": "french",
+    "source_article_id": "18",
+    "source_chunk_index": 31
+  },
+  {
+    "question": "Quelle est la source principale d'électricité en Bulgarie ?",
+    "answer": "L'énergie nucléaire.",
+    "language": "french",
+    "source_article_id": "406",
+    "source_chunk_index": 53
+  },
+  {
+    "question": "Pourquoi le sacre de Pierre II a-t-il eu lieu avant sa majorité ?",
+    "answer": "Pour aider le jeune souverain à prendre le pouvoir face à l'absence de véritable exécutif et à la crise de la régence.",
+    "language": "french",
+    "source_article_id": "398",
+    "source_chunk_index": 21
+  },
+  {
+    "question": "Quel guide touristique a classé l'Auvergne au sixième rang des régions incontournables en 2016 ?",
+    "answer": "Lonely Planet.",
+    "language": "french",
+    "source_article_id": "30",
+    "source_chunk_index": 89
+  },
+  {
+    "question": "Quel porte-avion le Brésil a-t-il acheté à la France en 2001 ?",
+    "answer": "Le Foch (rebaptisé São Paulo).",
+    "language": "french",
+    "source_article_id": "398",
+    "source_chunk_index": 110
+  },
+  {
+    "question": "Quel est le monument le plus connu d'Anvers mentionné dans le texte ?",
+    "answer": "La Cathédrale Notre-Dame.",
+    "language": "french",
+    "source_article_id": "156",
+    "source_chunk_index": 35
+  },
+  {
+    "question": "Durant quelles époques le monothéisme apparaît-il définitivement selon le texte ?",
+    "answer": "Les époques néo-babylonienne et achéménide.",
+    "language": "french",
+    "source_article_id": "123",
+    "source_chunk_index": 102
+  },
+  {
+    "question": "À quelle opération le gouvernement brésilien a-t-il participé dans les années 1970 pour lutter contre les opposants ?",
+    "answer": "L'opération Condor.",
+    "language": "french",
+    "source_article_id": "398",
+    "source_chunk_index": 37
+  },
+  {
+    "question": "Selon l'Unesco, quel était le taux de scolarisation dans l'enseignement supérieur en Afrique en 2012 ?",
+    "answer": "6 %.",
+    "language": "french",
+    "source_article_id": "181",
+    "source_chunk_index": 108
+  },
+  {
+    "question": "योग के संदर्भ में 'हिंदू दार्शनिक अवधारणाएँ' के अंतर्गत क्या आता है?",
+    "answer": "योग, भारतीय दर्शन, संस्कृत शब्द, ध्यान, व्यायाम।",
+    "language": "hindi",
+    "source_article_id": "1289",
+    "source_chunk_index": 38
+  },
+  {
+    "question": "ग्रेगरी कालदर्शक के अनुसार वर्ष के पहले महीने का नाम क्या है?",
+    "answer": "जनवरी (January).",
+    "language": "hindi",
+    "source_article_id": "120",
+    "source_chunk_index": 1
+  },
+  {
+    "question": "माइक्रोसॉफ्ट ने 2012 में सोशल नेटवर्क 'यमर' (Yammer) को कितने में खरीदा था?",
+    "answer": "US $ 1.2 बिलियन।",
+    "language": "hindi",
+    "source_article_id": "928",
+    "source_chunk_index": 23
+  },
+  {
+    "question": "मलयालम का आदि काव्य किसे माना जाता है?",
+    "answer": "रामचरितम्।",
+    "language": "hindi",
+    "source_article_id": "823",
+    "source_chunk_index": 11
+  },
+  {
+    "question": "बिहार में तेलशोधक कारख़ाना कहाँ स्थित है?",
+    "answer": "बरौनी (Barauni).",
+    "language": "hindi",
+    "source_article_id": "831",
+    "source_chunk_index": 14
+  },
+  {
+    "question": "क्रिकेट में यदि बल्लेबाज गेंद को मैदान की सीमारेखा तक हिट कर देता है तो क्या होता है?",
+    "answer": "रन बन जाते हैं।",
+    "language": "hindi",
+    "source_article_id": "884",
+    "source_chunk_index": 1
+  },
+  {
+    "question": "उत्तर प्रदेश में लगभग कितने प्रतिशत गर्भवती महिलाएँ घर पर ही बच्चों को जन्म देती हैं?",
+    "answer": "लगभग 42 प्रतिशत।",
+    "language": "hindi",
+    "source_article_id": "820",
+    "source_chunk_index": 56
+  },
+  {
+    "question": "खेल भावना क्या प्रेरणा देती है?",
+    "answer": "ईमानदारीपूर्वक खेलने, टीम के साथियों और विरोधियों के प्रति शिष्टाचार बरतने, नैतिक व्यवहार और सत्यनिष्ठा दिखाने तथा जीत या हार में बड़प्पन के प्रदर्शन की।",
+    "language": "hindi",
+    "source_article_id": "184",
+    "source_chunk_index": 4
+  },
+  {
+    "question": "किस मुगल सम्राट ने काशी के प्राचीन मंदिरों को विध्वस्त करा दिया था?",
+    "answer": "औरंगजेब।",
+    "language": "hindi",
+    "source_article_id": "1292",
+    "source_chunk_index": 7
+  },
+  {
+    "question": "पोरबंदर पक्षी अभयारण्य कितने एकड़ में फैला हुआ है?",
+    "answer": "9 एकड़।",
+    "language": "hindi",
+    "source_article_id": "1615",
+    "source_chunk_index": 6
+  },
+  {
+    "question": "¿Qué calzada romana pasaba por el paso de la Bureba?",
+    "answer": "Una de las principales calzadas romanas (y el Camino de Santiago en la Edad Media).",
+    "language": "spanish",
+    "source_article_id": "142",
+    "source_chunk_index": 2
+  },
+  {
+    "question": "¿Qué título otorgó Fernando el Católico a Alicante el 26 de julio de 1490?",
+    "answer": "El título de ciudad.",
+    "language": "spanish",
+    "source_article_id": "300",
+    "source_chunk_index": 33
+  },
+  {
+    "question": "¿De quién se cree que deriva el nombre \"América\"?",
+    "answer": "Del navegante y cosmógrafo florentino Amerigo Vespucci.",
+    "language": "spanish",
+    "source_article_id": "80",
+    "source_chunk_index": 1
+  },
+  {
+    "question": "¿Qué filósofos nacidos en Andalucía se mencionan en el texto?",
+    "answer": "Séneca, Ibn Gabirol, Maimónides, Averroes, Fernán Pérez de Oliva, Sebastián Fox Morcillo, Ángel Ganivet, Francisco Giner de los Ríos y María Zambrano.",
+    "language": "spanish",
+    "source_article_id": "271",
+    "source_chunk_index": 114
+  },
+  {
+    "question": "¿Qué porcentaje del metano atmosférico constituyen las emisiones de las arqueas metanógenas?",
+    "answer": "El 18% del total global.",
+    "language": "spanish",
+    "source_article_id": "101",
+    "source_chunk_index": 54
+  },
+  {
+    "question": "¿Qué representación es natural para las estrategias de evolución y la programación evolutiva?",
+    "answer": "La representación en coma flotante.",
+    "language": "spanish",
+    "source_article_id": "165",
+    "source_chunk_index": 31
+  },
+  {
+    "question": "¿Qué instrumento permite descomponer la luz en sus longitudes de onda para estudiar el Sol?",
+    "answer": "La espectroscopia.",
+    "language": "spanish",
+    "source_article_id": "261",
+    "source_chunk_index": 29
+  },
+  {
+    "question": "¿Quién reconstruyó la aldea de Alhadrín y la renombró San Juan de Aznalfarache en 1284?",
+    "answer": "Alfonso X.",
+    "language": "spanish",
+    "source_article_id": "89",
+    "source_chunk_index": 10
+  },
+  {
+    "question": "¿Qué significa el epíteto \"Diceo\" atribuido a Apolo?",
+    "answer": "Justo.",
+    "language": "spanish",
+    "source_article_id": "293",
+    "source_chunk_index": 44
+  },
+  {
+    "question": "¿De qué expresión latina proviene la palabra \"aldehído\"?",
+    "answer": "Alcohol dehydrogarium (alcohol deshidrogenado).",
+    "language": "spanish",
+    "source_article_id": "73",
+    "source_chunk_index": 0
+  }
+]
